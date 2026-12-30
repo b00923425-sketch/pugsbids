@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "pugauction",
+	"version": "${version}",
+	"name": "Pug Auction House",
+	"description": "Run auctions and giveaways with a pug host. Client-side: the panel and floating block show on your screen.",
+	"authors": ["pugoffical"],
+	"license": "MIT",
+	"icon": "assets/pugauction/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.pugoffical.pugauction.PugAuctionClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
